@@ -1,7 +1,7 @@
 # VocalPsy — État d'Avancement & Feuille de Route / Project Status
 
 > **Dernière mise à jour :** 23 décembre 2026  
-> **Porteur de projet :** ALRpsy Sàrl (`inmedica.ch`, Bulle, Suisse) — Dr méd. Alexandre CHANACHEV (PI) & Dre méd. Rayna Aleksandrova DABNISHKA-CHANACHEVA (Co-investigatrice)  
+> **Porteur de projet :** ALRpsy Sàrl (Bulle, Suisse · `cppg@hin.ch`) — Dr méd. Alexandre CHANACHEV (PI) & Dre méd. Rayna Aleksandrova DABNISHKA-CHANACHEVA (Co-investigatrice)  
 > **Statut réglementaire actuel :** Logiciel de recherche exploratoire non diagnostique (préparation étude observationnelle **ORH Chap. 2, Catégorie A** — Suisse)
 
 ---

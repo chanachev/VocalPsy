@@ -4,7 +4,7 @@
 
 ### Explainable Acoustic Vocal Biomarkers · Local-First Clinical Software · Swiss Zero-Knowledge Privacy
 
-**Projet de recherche clinique en santé mentale — ALRpsy Sàrl · [`inmedica.ch`](https://inmedica.ch) · Bulle, Suisse**
+**Projet de recherche clinique en santé mentale — ALRpsy Sàrl · [`cppg@hin.ch`](mailto:cppg@hin.ch) · Bulle, Suisse**
 
 [![IP Status](https://img.shields.io/badge/DSP%20Engine-100%25%20Clean%20IP-1D4ED8?style=flat-square)](#architecture--4-briques-fondamentales)
 [![Privacy](https://img.shields.io/badge/Privacy-Swiss%20Zero--Knowledge%20E2EE-059669?style=flat-square)](#souverainet%C3%A9-suisse--conformit%C3%A9)
@@ -111,6 +111,6 @@ flowchart LR
 
 - **Dr méd. Alexandre CHANACHEV** — Psychiatre et psychothérapeute FMH *(Investigateur principal, ALRpsy Sàrl, Bulle, Suisse)*
 - **Dre méd. Rayna Aleksandrova DABNISHKA-CHANACHEVA** — Psychiatre et psychothérapeute *(Co-investigatrice, ALRpsy Sàrl, Bulle, Suisse)*
-- **Portail institutionnel :** [`https://inmedica.ch`](https://inmedica.ch)
+- **Contact sécurisé (HIN) :** [`cppg@hin.ch`](mailto:cppg@hin.ch)
 
 *Nous accueillons avec intérêt les prises de contact de partenaires académiques suisses (psychiatrie universitaire, unités CTU, laboratoires de traitement du signal vocal et biostatisticiens) dans le cadre de la validation Phase 2 et de projets R&D Innosuisse.*
