@@ -70,6 +70,7 @@
 ## 4. Journal de bord daté (Changelog de suivi)
 
 - **2026-12-23 (soir) — JALON MAJEUR ✓ :** **Soumission officielle du dossier `VOCALPSY-P2` (ORH Chap. 2, Catégorie A) sur BASEC auprès de la CER-VD — enregistré sous `BASEC ProjectID 2026-02873`** (effectif plafond $N = 100$, FPI prévisionnel `31.03.2027`, LPLV `30.09.2028`).
+- **2026-12-23 (soir) — Communication scientifique :** Publication de l'annonce académique & R&D sur LinkedIn (`https://lnkd.in/p/ebkWsHY8`) ouvrant les échanges avec les partenaires suisses (CHUV / HUG / Idiap / Health Valley / Innosuisse).
 - **2026-12-23 :** Création du fil de suivi automatisable (`PROJECT_TRACKER.md`) pour suivi périodique Gemini / NotebookLM. Validation complète de la gouvernance `VOCALPSY-P2` : ALRpsy Sàrl (Bulle `S1-BULLE` uniquement), absence de conflit d'intérêts, Dr méd. Alexandre CHANACHEV désigné Responsable sécurité des données & analyse statistique.
 - **2026-12-23 :** Publication du dépôt public [`chanachev/VocalPsy`](https://github.com/chanachev/VocalPsy), de la vitrine GitHub Pages (`https://chanachev.github.io/VocalPsy/`) et des présentations minimalistes FR/EN (8 slides).
 - **2026-12-22 – 2026-12-23 :** Mise en production du relais E2EE Zero-Knowledge 100 % suisse (Genève), validation de la synchronisation initiale depuis Windows 11 (0 conflit, 0 erreur) et mise en pause définitive du prototype cloud précédent.
