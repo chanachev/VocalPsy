@@ -9,7 +9,7 @@
 [![IP Status](https://img.shields.io/badge/DSP%20Engine-100%25%20Clean%20IP-1D4ED8?style=flat-square)](#architecture--4-briques-fondamentales)
 [![Privacy](https://img.shields.io/badge/Privacy-Swiss%20Zero--Knowledge%20E2EE-059669?style=flat-square)](#souverainet%C3%A9-suisse--conformit%C3%A9)
 [![Tests](https://img.shields.io/badge/Automated%20Tests-166%20Passing-0D9488?style=flat-square)](#%C3%A9tat-davancement-du-projet--project-status)
-[![Clinical Stage](https://img.shields.io/badge/Clinical%20Phase-Phase%202%20HRO%20Cat.%20A%20Ready-D97706?style=flat-square)](STATUS.md)
+[![Clinical Stage](https://img.shields.io/badge/Clinical%20Phase-Phase%202%20BASEC%20Submitted-059669?style=flat-square)](STATUS.md)
 [![Regulatory](https://img.shields.io/badge/Status-Research%20Only%20%28Non--Diagnostic%29-475569?style=flat-square)](#avertissement-r%C3%A9glementaire--regulatory-notice)
 
 [Français](#pr%C3%A9sentation-du-projet) · [English Summary](#english-overview) · [Fil de suivi (`PROJECT_TRACKER.md`)](PROJECT_TRACKER.md) · [État d'avancement (`STATUS.md`)](STATUS.md) · [Présentation FR (8 slides `.pptx`)](presentations/VocalPsy_Public_Overview_2026_FR.pptx) · [Presentation EN (8 slides `.pptx`)](presentations/VocalPsy_Public_Overview_2026_EN.pptx)
@@ -19,7 +19,7 @@
 ---
 
 > **Avertissement réglementaire / Regulatory Notice :**  
-> **VocalPsy** est un logiciel de **recherche clinique exploratoire et non diagnostique** entrant en phase de validation observationnelle (**ORH Chap. 2, Catégorie A**, Suisse). Il ne constitue **pas** un dispositif médical certifié CE / ODim et ne doit pas être utilisé pour poser un diagnostic ni guider une décision thérapeutique.  
+> **VocalPsy** est un logiciel de **recherche clinique exploratoire et non diagnostique** faisant l'objet d'une demande d'autorisation observationnelle (**ORH Chap. 2, Catégorie A**, Suisse — **déposée sur BASEC / CER-VD le 23.12.2026**). Il ne constitue **pas** un dispositif médical certifié CE / ODim et ne doit pas être utilisé pour poser un diagnostic ni guider une décision thérapeutique.  
 > *Ce dépôt public présente la vision scientifique, l'architecture générale et l'état d'avancement du projet. Le code source propriétaire et les dossiers cliniques complets sont maintenus dans des dépôts privés distincts.*
 
 ---
@@ -58,12 +58,12 @@ flowchart LR
 
 ## État d'avancement du projet / Project Status
 
-*Suivi complet des jalons disponible dans [`STATUS.md`](STATUS.md) — Dernière mise à jour : **23 décembre 2026**.*
+*Suivi complet des jalons disponible dans [`PROJECT_TRACKER.md`](PROJECT_TRACKER.md) & [`STATUS.md`](STATUS.md) — Dernière mise à jour : **23 décembre 2026**.*
 
 | Phase | Jalons clés | Statut |
 | :--- | :--- | :---: |
 | **Phase 1 — Ingénierie & Preuve technique** | Moteur 100 % Clean IP `VocalPsy-DSP v1` (26 biomarqueurs), interface 6 onglets dont $\theta$/$\zeta$ & **Mode aveugle CER**, exécutables Windows 11 & macOS, **156 tests `pytest`** + **10/10 tests E2EE**, relais suisse Zero-Knowledge en production. | **Terminée ✓** |
-| **Phase 2 — Étude observationnelle `VOCALPSY-P2` (ORH Cat. A)** | Dossier complet **BASEC / CER-VD** finalisé (Protocole Swissethics + Guide IA avril 2025 + PPIE, Feuille d'information & Consentements, SOP/CRF, AIPD nLPD & Notice logicielle). Cohorte cible : $N = 60\text{–}100$ patients suivis 24 semaines, co-critère primaire $\text{ICC} \ge 0,75$. | **Prête au dépôt ▸** |
+| **Phase 2 — Étude observationnelle `VOCALPSY-P2` (ORH Cat. A)** | Dossier complet **BASEC / CER-VD** **officiellement soumis le 23.12.2026** (Protocole Swissethics + Guide IA avril 2025 + PPIE, Synopsis, Consentements, SOP/CRF, AIPD nLPD & Notice IA). Cohorte : $N_{\max} = 100$ (cible 80), 24 semaines, co-critère primaire $\text{ICC} \ge 0,75$. | **Déposée CER-VD ✓** |
 | **Partenariats R&D suisses (Innosuisse)** | Ouverture à des collaborations académiques suisses (départements de psychiatrie, unités CTU, laboratoires de traitement de la parole — ex. CHUV, HUG, Idiap). | **Ouvert aux échanges ▸** |
 | **Phase 3 — Dispositif médical & eCOA (Horizon 18–36 m)** | Système qualité **ISO 13485 / IEC 62304 / ISO 14971**, investigation clinique multicentrique **OClin-Dim / Swissmedic** et certification **CE / ODim Classe IIa** *(conditionnée aux résultats Phase 2)*. | **Planifiée ○** |
 
@@ -92,7 +92,7 @@ flowchart LR
 - **100% Clean IP DSP (`VocalPsy-DSP v1`):** extracts 26 auditable physical vocal indicators locally in pure NumPy/SciPy — zero speech-to-text transcription and zero encumbered third-party models.
 - **Glass-Box Clinical AI (`θ` / `ζ`):** L2 logistic probabilities evaluated with leak-free `StratifiedGroupKFold`, built-in **CER Blind Mode** for observational research, and privacy-preserving federated weight sharing (`.vpk.json`, zero patient data).
 - **Swiss Zero-Knowledge Privacy:** client-side `Scrypt + AES-256-GCM` encryption over a Swiss-hosted relay outside the US CLOUD Act, compliant with Swiss nFADP (SR 235.1) and Art. 321 SCC.
-- **Current Milestone (Dec. 2026):** Phase 1 engineering & verification completed (**156 `pytest` + 10 E2EE tests passing**); Phase 2 prospective observational study dossier (**`VOCALPSY-P2`**, Swiss HRO Chapter 2 Category A, $N = 60\text{–}100$, target $\text{ICC} \ge 0.75$) finalized for **BASEC / CER-VD** submission.
+- **Current Milestone (Dec. 23, 2026):** Phase 1 engineering & verification completed (**156 `pytest` + 10 E2EE tests passing**); Phase 2 prospective observational study dossier (**`VOCALPSY-P2`**, Swiss HRO Chapter 2 Category A, $N_{\max} = 100$, target $\text{ICC} \ge 0.75$) **officially submitted on BASEC to CER-VD**.
 
 ---
 
