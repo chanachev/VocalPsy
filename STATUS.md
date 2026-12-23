@@ -34,4 +34,8 @@
 ### Prochaines étapes (T1–T4 2027)
 - **T1 2027 :** Dépôt officiel sur BASEC (CER-VD), consultation patients-partenaires (PPIE), qualification acoustique finale du site et échanges partenaires académiques (Innosuisse).
 - **T2–T4 2027 :** Recrutement de la cohorte prospective ($N = 60\text{–}100$) et analyse intermédiaire de fidélité test-retest ($\text{ICC} \ge 0,75$).
-- **2028 :** Gel de base horodaté SHA-256, analyse statistique finale indépendante et soumission d'un manuscrit scientifique (*Open Access*, guidelines STROBE & TRIPOD+AI).
+- **2028 :** Gel de base horodaté SHA-256, analyse statistique finale reproductible (sous la responsabilité du Dr méd. Alexandre CHANACHEV, avec relecture académique externe optionnelle) et soumission d'un manuscrit scientifique (*Open Access*, guidelines STROBE & TRIPOD+AI).
+
+---
+
+*Voir aussi le fil de suivi détaillé prêt pour suivi automatisé (Gemini / NotebookLM) : [`PROJECT_TRACKER.md`](PROJECT_TRACKER.md).*

@@ -12,7 +12,7 @@
 [![Clinical Stage](https://img.shields.io/badge/Clinical%20Phase-Phase%202%20HRO%20Cat.%20A%20Ready-D97706?style=flat-square)](STATUS.md)
 [![Regulatory](https://img.shields.io/badge/Status-Research%20Only%20%28Non--Diagnostic%29-475569?style=flat-square)](#avertissement-r%C3%A9glementaire--regulatory-notice)
 
-[Français](#pr%C3%A9sentation-du-projet) · [English Summary](#english-overview) · [État d'avancement (`STATUS.md`)](STATUS.md) · [Présentation FR (8 slides `.pptx`)](presentations/VocalPsy_Public_Overview_2026_FR.pptx) · [Presentation EN (8 slides `.pptx`)](presentations/VocalPsy_Public_Overview_2026_EN.pptx)
+[Français](#pr%C3%A9sentation-du-projet) · [English Summary](#english-overview) · [Fil de suivi (`PROJECT_TRACKER.md`)](PROJECT_TRACKER.md) · [État d'avancement (`STATUS.md`)](STATUS.md) · [Présentation FR (8 slides `.pptx`)](presentations/VocalPsy_Public_Overview_2026_FR.pptx) · [Presentation EN (8 slides `.pptx`)](presentations/VocalPsy_Public_Overview_2026_EN.pptx)
 
 </div>
 

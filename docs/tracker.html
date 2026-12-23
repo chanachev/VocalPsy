@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VocalPsy — Fil de Suivi du Projet (Project Tracker)</title>
+  <meta name="description" content="Suivi structuré et daté du projet de recherche clinique VocalPsy (ALRpsy Sàrl, Bulle, Suisse) — Phase 1 terminée, dossier BASEC/CER-VD Phase 2 prêt au dépôt.">
+  <style>
+    :root {
+      --navy: #0B1F3A;
+      --blue: #1D4ED8;
+      --teal: #0D9488;
+      --amber: #D97706;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --border: #E2E8F0;
+      --text: #1E293B;
+      --muted: #64748B;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, var(--navy), #15315B);
+      color: #fff;
+      padding: 2.2rem 1.5rem;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 0 1.25rem; }
+    h1 { margin: 0 0 0.4rem; font-size: 1.9rem; }
+    .meta { color: #CBD5E1; font-size: 0.95rem; margin: 0.25rem 0; }
+    .nav { margin-top: 1rem; display: flex; gap: 0.75rem; flex-wrap: wrap; }
+    .nav a {
+      color: #fff; text-decoration: none; font-size: 0.88rem;
+      padding: 0.4rem 0.85rem; border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.28); background: rgba(255,255,255,0.08);
+    }
+    .nav a:hover { background: rgba(255,255,255,0.18); }
+    main { padding: 2rem 0 3rem; }
+    section {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 1.5rem; margin-bottom: 1.5rem;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+    h2 { margin-top: 0; color: var(--navy); font-size: 1.25rem; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; }
+    h3 { color: var(--blue); font-size: 1.02rem; margin-bottom: 0.5rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    th, td { text-align: left; padding: 0.65rem 0.75rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: #F1F5F9; color: var(--navy); font-weight: 600; }
+    .badge {
+      display: inline-block; padding: 0.18rem 0.6rem; border-radius: 999px;
+      font-size: 0.78rem; font-weight: 600; white-space: nowrap;
+    }
+    .done { background: #DCFCE7; color: #166534; }
+    .active { background: #FEF3C7; color: #92400E; }
+    .todo { background: #E2E8F0; color: #334155; }
+    ul.checklist { list-style: none; padding-left: 0; }
+    ul.checklist li { padding: 0.35rem 0; border-bottom: 1px dashed #F1F5F9; }
+    .chk-ok { color: var(--teal); font-weight: 700; margin-right: 0.45rem; }
+    .chk-no { color: var(--amber); font-weight: 700; margin-right: 0.45rem; }
+    footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 1rem 1.5rem 2.5rem; }
+    code { background: #F1F5F9; padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.88em; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>VocalPsy — Fil de Suivi du Projet</h1>
+      <p class="meta"><strong>Dernière mise à jour :</strong> 2026-12-23 · <strong>Porteur :</strong> ALRpsy Sàrl (Bulle, Suisse · cppg@hin.ch)</p>
+      <p class="meta"><strong>Équipe :</strong> Dr méd. Alexandre CHANACHEV (PI, Responsable sécurité des données &amp; analyse statistique) · Dre méd. Rayna Aleksandrova DABNISHKA-CHANACHEVA (Co-investigatrice)</p>
+      <div class="nav">
+        <a href="index.html">← Page vitrine VocalPsy</a>
+        <a href="https://raw.githubusercontent.com/chanachev/VocalPsy/main/PROJECT_TRACKER.md">Version Markdown brut (Raw)</a>
+        <a href="https://github.com/chanachev/VocalPsy/blob/main/PROJECT_TRACKER.md">Voir sur GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>1. Tableau de bord synthétique (Statut : Phase 1 terminée · Phase 2 prête au dépôt)</h2>
+      <table>
+        <thead>
+          <tr><th>Axe de travail</th><th>Phase</th><th>Avancement</th><th>Statut</th><th>Prochaine action clé</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Logiciel VocalPsyDesktop (v6-proprietary)</strong></td><td>Phase 1</td><td>100 %</td><td><span class="badge done">Terminé ✓</span></td><td>Gel de version pour Phase 2 (156 tests pytest OK)</td></tr>
+          <tr><td><strong>Moteur VocalPsy-DSP v1 (26 biomarqueurs)</strong></td><td>Phase 1</td><td>100 %</td><td><span class="badge done">Terminé ✓</span></td><td>100 % Clean IP, zéro transcription, déterministe</td></tr>
+          <tr><td><strong>Module θ / ζ &amp; Mode aveugle CER</strong></td><td>Phase 1</td><td>100 %</td><td><span class="badge done">Terminé ✓</span></td><td>Vérification systématique sur chaque visite Phase 2</td></tr>
+          <tr><td><strong>Synchronisation E2EE suisse (Zero-Knowledge)</strong></td><td>Phase 1</td><td>85 %</td><td><span class="badge active">En cours ▸</span></td><td>Appairer le poste macOS (Windows 11 validé en prod)</td></tr>
+          <tr><td><strong>Dossier BASEC / CER-VD (VOCALPSY-P2, ORH Cat. A)</strong></td><td>Phase 2</td><td>90 %</td><td><span class="badge active">Prêt au dépôt ▸</span></td><td>Ouvrir brouillon BASEC, compléter 4 champs admin, déposer PDF</td></tr>
+          <tr><td><strong>Préparation opérationnelle site S1-BULLE</strong></td><td>Phase 2</td><td>50 %</td><td><span class="badge active">En cours ▸</span></td><td>Qualification acoustique (&lt; 45 dBA), micro USB fixe, PPIE</td></tr>
+          <tr><td><strong>Partenariats académiques &amp; Innosuisse</strong></td><td>Phase 2</td><td>15 %</td><td><span class="badge todo">À lancer ○</span></td><td>Approche CHUV / HUG / Idiap Martigny (Chèque 15 kCHF)</td></tr>
+          <tr><td><strong>Recrutement cohorte (N = 60–100, ICC ≥ 0,75)</strong></td><td>Phase 2</td><td>0 %</td><td><span class="badge todo">Après CER ○</span></td><td>Démarrage après autorisation écrite CER-VD (cible T2 2027)</td></tr>
+          <tr><td><strong>Certification CE / ODim Classe IIa</strong></td><td>Phase 3</td><td>0 %</td><td><span class="badge todo">Planifié ○</span></td><td>Conditionné aux résultats métrologiques Phase 2</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>2. Échéances &amp; dates clés</h2>
+      <table>
+        <thead>
+          <tr><th>Date cible</th><th>Jalon</th><th>Statut</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>2026-12-24 → 2027-01-03</strong></td><td>Fermeture annuelle secrétariat CER-VD (portail BASEC accessible 24h/24 pour brouillon)</td><td><span class="badge active">En cours</span></td></tr>
+          <tr><td><strong>2026-12-24+</strong></td><td>Configuration &amp; première synchronisation E2EE sur le poste macOS</td><td><span class="badge active">Prioritaire</span></td></tr>
+          <tr><td><strong>2027-01-04</strong></td><td>Réouverture officielle CER-VD — dépôt officiel du dossier <code>VOCALPSY-P2</code></td><td><span class="badge active">Prioritaire</span></td></tr>
+          <tr><td><strong>2027-01-15</strong></td><td>Relecture PPIE de la Feuille d'information (2–3 patients-partenaires)</td><td><span class="badge todo">Planifié</span></td></tr>
+          <tr><td><strong>2027-01-31</strong></td><td>Qualification poste/micro <code>S1-BULLE</code> &amp; Go/No-Go AIPD pré-inclusion</td><td><span class="badge todo">Planifié</span></td></tr>
+          <tr><td><strong>2027-02 → 2027-03</strong></td><td>Décision CER-VD (30–60 j) &amp; prises de contact Innosuisse / CHUV / HUG / Idiap</td><td><span class="badge todo">À venir</span></td></tr>
+          <tr><td><strong>2027-T2 → 2027-T4</strong></td><td>Recrutement longitudinal N = 60–100 (cible 80) + test-retest n ≥ 35</td><td><span class="badge todo">À venir</span></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>3. Check-list des tâches actives</h2>
+      <h3>Priorité 1 — Court terme (Décembre 2026 – Janvier 2027)</h3>
+      <ul class="checklist">
+        <li><span class="chk-ok">☑</span> Logiciel <code>VocalPsyDesktop v6-proprietary</code> finalisé (100 % Clean IP, 156 tests, Onglet 6 θ/ζ + Mode aveugle CER)</li>
+        <li><span class="chk-ok">☑</span> Relais E2EE suisse Zero-Knowledge en production (10/10 tests) + Windows 11 synchronisé</li>
+        <li><span class="chk-ok">☑</span> 8 pièces du dossier BASEC / CER-VD finalisées (ALRpsy Sàrl Bulle, 0 conflit d'intérêts, Dr Chanachev responsable sécurité données &amp; statistiques)</li>
+        <li><span class="chk-no">☐</span> <strong>Poste macOS :</strong> sauvegarde préventive, dérivation clé locale Scrypt, première synchro E2EE &amp; lanceur 1-clic</li>
+        <li><span class="chk-no">☐</span> <strong>Brouillon BASEC :</strong> ouvrir le dossier <code>VOCALPSY-P2</code> sur <code>submissions.swissethics.ch</code> (CER-VD) pour obtenir le N° BASEC</li>
+        <li><span class="chk-no">☐</span> <strong>4 champs administratifs BASEC :</strong> N° BASEC, certificat GCP (ICH E6(R3)) + CV datés/signés, assureur/police RC pro ALRpsy Sàrl, modèle micro USB</li>
+        <li><span class="chk-no">☐</span> <strong>Signature, export PDF &amp; dépôt officiel</strong> sur BASEC dès le 4 janvier 2027</li>
+      </ul>
+
+      <h3>Priorité 2 — Pré-inclusion (Go/No-Go AIPD)</h3>
+      <ul class="checklist">
+        <li><span class="chk-no">☐</span> Vérifier BitLocker (Win 11) + FileVault (macOS) et archiver le DPA hébergeur suisse (art. 321 CP)</li>
+        <li><span class="chk-no">☐</span> Mettre en coffre la phrase secrète E2EE + réussir un test de restauration à blanc</li>
+        <li><span class="chk-no">☐</span> Conduire la consultation PPIE (2–3 patients-partenaires) et implémenter SQLCipher au repos</li>
+      </ul>
+
+      <h3>Priorité 3 — Partenariats académiques &amp; Innosuisse</h3>
+      <ul class="checklist">
+        <li><span class="chk-no">☐</span> Contacter CHUV / HUG / Idiap Martigny et monter le Chèque d'innovation Innosuisse (15 kCHF)</li>
+        <li><span class="chk-no">☐</span> Enregistrer publiquement le protocole (RAPS / OSF) après autorisation CER-VD et démarrer les inclusions</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Journal de bord récent</h2>
+      <ul>
+        <li><strong>2026-12-23 :</strong> Mise en place de ce fil de suivi automatisable pour Gemini / NotebookLM. Dossier BASEC / CER-VD complet et harmonisé (ALRpsy Sàrl Bulle uniquement, 0 COI, Dr méd. Alexandre CHANACHEV responsable sécurité des données &amp; statistiques).</li>
+        <li><strong>2026-12-23 :</strong> Mise en ligne de la page vitrine publique VocalPsy et des présentations minimalistes FR/EN (8 slides).</li>
+        <li><strong>2026-12-22 – 2026-12-23 :</strong> Déploiement en production du relais E2EE Zero-Knowledge en Suisse et validation de la synchronisation initiale Windows 11.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    VocalPsy · ALRpsy Sàrl (Bulle, Suisse · cppg@hin.ch) · Logiciel de recherche exploratoire non diagnostique (ORH Chap. 2 Catégorie A) · Zéro donnée patient ni secret sur ce tracker public.
+  </footer>
+</body>
+</html>
