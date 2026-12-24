@@ -16,7 +16,7 @@
 | **A. Logiciel `VocalPsyDesktop` (`v6-proprietary`)** | Phase 1 | 100 % | Terminé ✓ | Parité complète Win 11 `.exe` + macOS `.app` (`v6-theta-zeta`, 156 tests `pytest` OK) |
 | **B. Moteur DSP propriétaire (`VocalPsy-DSP v1`)** | Phase 1 | 100 % | Terminé ✓ | 26 biomarqueurs auditables, 100 % Clean IP, zéro transcription |
 | **C. Module exploratoire $\theta$ / $\zeta$ & Mode aveugle CER** | Phase 1 | 100 % | Terminé ✓ | Vérification systématique Mode aveugle sur chaque visite Phase 2 |
-| **D. Synchronisation E2EE suisse (Zero-Knowledge)** | Phase 1 | 95 % | En cours ▸ | macOS synchronisé (0 conflit) + lanceur 1-clic OK ; aligner chemin cible final sur Windows 11 & purger les anciens blobs de test |
+| **D. Synchronisation E2EE suisse (Zero-Knowledge)** | Phase 1 | 100 % | **Terminé ✓** | Parité bidirectionnelle complète Windows 11 ↔ macOS validée (0 conflit, lanceurs 1-clic sur les deux OS) |
 | **E. Dossier éthique BASEC / CER-VD (`2026-02873`)** | Phase 2 | 100 % | **Déposé CER-VD ✓** | Archiver le PDF-summary `2026-02873` ; suivi contrôle formel dès le 04.01.2027 |
 | **F. Préparation opérationnelle du site (`S1-BULLE`)** | Phase 2 | 55 % | En cours ▸ | Qualification acoustique ($< 45\text{ dBA}$), micro USB fixe, PPIE (2–3 patients) |
 | **G. Partenariats académiques & Innosuisse** | Phase 2 | 15 % | À lancer ○ | Prises de contact CHUV / HUG / Idiap Martigny (Chèque 15 kCHF) |
@@ -30,7 +30,7 @@
 | Date cible | Jalon / Échéance | Impact | Statut |
 | :--- | :--- | :--- | :--- |
 | **2026-12-23** | **Soumission officielle `VOCALPSY-P2` sur BASEC — `BASEC 2026-02873` (CER-VD)** | Dossier ORH Chap. 2 Cat. A enregistré avec accusé de réception | **Réalisé ✓** |
-| **2026-12-24** | **Compilation macOS `v6-theta-zeta` & synchronisation E2EE Zero-Knowledge validée** | Parité applicative Win 11 ↔ macOS & lanceur 1-clic opérationnel (0 conflit) | **Réalisé ✓** |
+| **2026-12-24** | **Parité complète macOS ↔ Windows 11 (`v6-theta-zeta` + E2EE suisse bidirectionnel)** | Base unifiée synchronisée sur les deux OS (0 conflit) + lanceurs 1-clic opérationnels | **Réalisé ✓** |
 | **2026-12-24 → 2027-01-03** | Fermeture annuelle du secrétariat CER-VD | Dossier `2026-02873` déjà en file d'attente pour réouverture | En cours |
 | **2027-01-04** | **Réouverture officielle CER-VD** — contrôle formel (`2026-02873`, ~7 j ouvrables) | Préparer d'éventuelles réponses rapides (dont titre complet 250 car. si réouvert) | Prioritaire |
 | **2027-01-15** | Consultation **PPIE** (2–3 patients-partenaires sur la Feuille d'information) | Recommandation Swissethics 2025–2026 avant inclusion | Planifié |
@@ -44,13 +44,12 @@
 
 ### Priorité 1 — Court terme (Décembre 2026 – Janvier 2027)
 - [x] Finaliser `VocalPsyDesktop v6-proprietary` (100 % Clean IP, 156 tests `pytest`, Onglet 6 $\theta$/$\zeta$ + Mode aveugle CER) sur Windows 11 et macOS
-- [x] Déployer le relais E2EE Zero-Knowledge en Suisse (AES-256-GCM + Scrypt, 10/10 tests), appairer le poste **macOS** (déchiffrement vérifié, synchro E2EE 0 conflit, lanceur 1-clic)
+- [x] Déployer le relais E2EE Zero-Knowledge en Suisse (AES-256-GCM + Scrypt, 10/10 tests) et valider la **synchronisation bidirectionnelle complète Windows 11 ↔ macOS** (0 conflit, lanceurs 1-clic opérationnels)
 - [x] Rédiger l'intégralité du dossier BASEC / CER-VD (Protocole ORH Cat. A, Synopsis FR/EN, Consentements, SOP/CRF, AIPD/DMP, Notice IA, Attestation site `S1-BULLE`)
 - [x] Harmoniser la gouvernance : ALRpsy Sàrl (Bulle uniquement), absence de conflit d'intérêts, Dr méd. Alexandre CHANACHEV responsable sécurité des données & analyse statistique
 - [x] Publier la vitrine publique du projet et les présentations minimalistes FR/EN (8 diapositives)
 - [x] **Soumettre officiellement le dossier `VOCALPSY-P2` sur BASEC (CER-VD) — `ProjectID : 2026-02873`** (23.12.2026)
 - [ ] **Archiver le PDF-summary officiel `BASEC 2026-02873`** (*My Account → Manage my applications → View*) dans le classeur d'étude (TMF/ISF)
-- [ ] **Poste Windows 11 :** aligner le répertoire synchronisé sur le répertoire applicatif natif et purger les anciens blobs de test initiaux sur le relais suisse
 - [ ] **Suivi CER-VD `2026-02873` (dès le 04.01.2027) :** répondre rapidement à toute éventuelle question du contrôle formel ou de la commission (format *track-changes* + *clean*)
 
 ### Priorité 2 — Pré-inclusion (Janvier – Mars 2027, Go/No-Go AIPD)
@@ -69,7 +68,7 @@
 
 ## 4. Journal de bord daté (Changelog de suivi)
 
-- **2026-12-24 — Parité macOS & E2EE validée ✓ :** Compilation et signature de **`VocalPsyDesktop.app` (`v6-theta-zeta`)** sur macOS Intel, vérification bout-en-bout du déchiffrement AES-256-GCM / Scrypt entre postes, synchronisation E2EE vers le relais suisse (0 conflit) et création du lanceur 1-clic macOS.
+- **2026-12-24 — Parité complète macOS ↔ Windows 11 validée (100 %) ✓ :** Compilation & signature de **`VocalPsyDesktop.app` (`v6-theta-zeta`)** sur macOS Intel, vérification bout-en-bout du déchiffrement AES-256-GCM / Scrypt, unification des bases entre les deux postes (0 conflit), synchronisation E2EE suisse bidirectionnelle et lanceurs 1-clic actifs sur les deux systèmes.
 - **2026-12-23 (soir) — JALON MAJEUR ✓ :** **Soumission officielle du dossier `VOCALPSY-P2` (ORH Chap. 2, Catégorie A) sur BASEC auprès de la CER-VD — enregistré sous `BASEC ProjectID 2026-02873`** (effectif plafond $N = 100$, FPI prévisionnel `31.03.2027`, LPLV `30.09.2028`).
 - **2026-12-23 (soir) — Communication scientifique :** Publication de l'annonce académique & R&D sur LinkedIn (`https://lnkd.in/p/ebkWsHY8`) ouvrant les échanges avec les partenaires suisses (CHUV / HUG / Idiap / Health Valley / Innosuisse).
 - **2026-12-23 :** Création du fil de suivi automatisable (`PROJECT_TRACKER.md`) pour suivi périodique Gemini / NotebookLM. Validation complète de la gouvernance `VOCALPSY-P2` : ALRpsy Sàrl (Bulle `S1-BULLE` uniquement), absence de conflit d'intérêts, Dr méd. Alexandre CHANACHEV désigné Responsable sécurité des données & analyse statistique.
