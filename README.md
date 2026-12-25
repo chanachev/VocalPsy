@@ -1,6 +1,10 @@
 <div align="center">
 
-# VocalPsy
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/vocalpsy-logo-resonance-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/assets/vocalpsy-logo-resonance.png">
+  <img alt="VocalPsy" src="docs/assets/vocalpsy-logo-resonance.png" width="320">
+</picture>
 
 ### Explainable Acoustic Vocal Biomarkers · Local-First Clinical Software · Swiss Zero-Knowledge Privacy
 

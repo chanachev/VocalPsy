@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>VocalPsy — Explainable Vocal Biomarkers &amp; Swiss Clinical Research</title>
+  <link rel="icon" type="image/png" href="assets/vocalpsy-icon-resonance.png" />
   <style>
     :root {
       --navy: #0F172A;
@@ -30,14 +31,16 @@
     .hero {
       background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
       color: var(--white);
-      padding: 3.5rem 1.5rem 3rem;
+      padding: 2.8rem 1.5rem 3rem;
       border-top: 6px solid var(--blue);
     }
     .container { max-width: 1040px; margin: 0 auto; }
     .top-bar {
       display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;
-      margin-bottom: 2rem; font-size: 0.88rem; color: #CBD5E1;
+      margin-bottom: 1.8rem; font-size: 0.88rem; color: #CBD5E1;
     }
+    .brand-logo { height: 52px; width: auto; display: block; }
+    .top-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 0.65rem; }
     .pill {
       display: inline-block; padding: 0.3rem 0.75rem; border-radius: 999px;
       background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.16); font-weight: 600;
@@ -114,21 +117,24 @@
 
 <div class="disclaimer">
   <div class="container">
-    <span data-lang="fr"><strong>Information réglementaire :</strong> VocalPsy est un logiciel de recherche exploratoire non diagnostique entrant en Phase 2 observationnelle (ORH Cat. A, Suisse). Il ne constitue pas un dispositif médical certifié CE / ODim.</span>
-    <span data-lang="en"><strong>Regulatory Notice:</strong> VocalPsy is exploratory, non-diagnostic research software entering Phase 2 observational validation (Swiss HRO Cat. A). It is not a CE / MedDO certified medical device.</span>
+    <span data-lang="fr"><strong>Information réglementaire :</strong> VocalPsy est un logiciel de recherche exploratoire non diagnostique (étude observationnelle <strong>BASEC 2026-02873</strong>, ORH Cat. A, déposée auprès de la CER-VD le 23.12.2026). Il ne constitue pas un dispositif médical certifié CE / ODim.</span>
+    <span data-lang="en"><strong>Regulatory Notice:</strong> VocalPsy is exploratory, non-diagnostic research software (observational study <strong>BASEC 2026-02873</strong>, Swiss HRO Cat. A, submitted to CER-VD on Dec 23, 2026). It is not a CE / MedDO certified medical device.</span>
   </div>
 </div>
 
 <header class="hero">
   <div class="container">
     <div class="top-bar">
-      <span class="pill">ALRpsy Sàrl · Bulle, Switzerland · cppg@hin.ch</span>
-      <button class="lang-btn" onclick="document.body.classList.toggle('en')">FR / EN</button>
+      <img class="brand-logo" src="assets/vocalpsy-logo-resonance-dark.png" alt="VocalPsy" />
+      <div class="top-actions">
+        <span class="pill">ALRpsy Sàrl · Bulle, Switzerland · cppg@hin.ch</span>
+        <button class="lang-btn" onclick="document.body.classList.toggle('en')">FR / EN</button>
+      </div>
     </div>
     <div class="eyebrow" data-lang="fr">Projet de recherche clinique · Biomarqueurs vocaux explicables</div>
     <div class="eyebrow" data-lang="en">Clinical Research Project · Explainable Vocal Biomarkers</div>
-    <h1 data-lang="fr">VocalPsy : Analyse Vocale Explicable, Suivi Longitudinal &amp; Souveraineté Suisse</h1>
-    <h1 data-lang="en">VocalPsy: Explainable Vocal Biomarkers, Longitudinal Tracking &amp; Swiss Privacy</h1>
+    <h1 data-lang="fr">Analyse Vocale Explicable, Suivi Longitudinal &amp; Souveraineté Suisse</h1>
+    <h1 data-lang="en">Explainable Vocal Biomarkers, Longitudinal Tracking &amp; Swiss Privacy</h1>
     <p class="lead" data-lang="fr">Logiciel clinique et de recherche 100 % Local-First combinant 26 biomarqueurs acoustiques propriétaires (VocalPsy-DSP v1, zéro transcription), une modélisation logistique transparente θ/ζ en Mode aveugle CER et une synchronisation chiffrée Zero-Knowledge en Suisse.</p>
     <p class="lead" data-lang="en">100% Local-First clinical research software combining 26 proprietary acoustic biomarkers (VocalPsy-DSP v1, zero speech transcription), transparent θ/ζ logistic modeling with CER Blind Mode, and Swiss Zero-Knowledge encrypted sync.</p>
 
@@ -152,16 +158,19 @@
         <div class="kpi-sub" data-lang="en">AES-256-GCM · nFADP &amp; Art. 321 SCC</div>
       </div>
       <div class="kpi amber">
-        <div class="kpi-label">Clinical Stage</div>
-        <div class="kpi-val" data-lang="fr">Phase 2 prête</div>
-        <div class="kpi-val" data-lang="en">Phase 2 Ready</div>
-        <div class="kpi-sub">VOCALPSY-P2 · HRO Cat. A (N = 60–100)</div>
+        <div class="kpi-label">Clinical Stage · CER-VD</div>
+        <div class="kpi-val" data-lang="fr">BASEC 2026-02873 ✓</div>
+        <div class="kpi-val" data-lang="en">BASEC 2026-02873 ✓</div>
+        <div class="kpi-sub" data-lang="fr">Déposé le 23.12.2026 · ORH Cat. A (N ≤ 100)</div>
+        <div class="kpi-sub" data-lang="en">Submitted Dec 23, 2026 · HRO Cat. A (N ≤ 100)</div>
       </div>
     </div>
 
     <div class="cta-row">
       <a class="btn btn-primary" href="https://github.com/chanachev/VocalPsy/raw/main/presentations/VocalPsy_Public_Overview_2026_FR.pptx" data-lang="fr">Télécharger la présentation FR (8 slides .pptx)</a>
       <a class="btn btn-primary" href="https://github.com/chanachev/VocalPsy/raw/main/presentations/VocalPsy_Public_Overview_2026_EN.pptx" data-lang="en">Download Public Deck EN (8 slides .pptx)</a>
+      <a class="btn btn-outline" href="tracker.html" data-lang="fr">Fil de suivi (Tracker)</a>
+      <a class="btn btn-outline" href="tracker.html" data-lang="en">Project Tracker</a>
       <a class="btn btn-outline" href="https://github.com/chanachev/VocalPsy">GitHub · chanachev/VocalPsy</a>
       <a class="btn btn-outline" href="mailto:cppg@hin.ch">Contact HIN · cppg@hin.ch</a>
     </div>
